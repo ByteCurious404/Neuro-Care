@@ -1,0 +1,148 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="images/teddy-bear-tiitle-icon.png"
+    />
+    <title>Neurocare Home page</title>
+  </head>
+  <body>
+    <header class="header">
+      <a class="logo-image" href="index.html"
+        ><img src="images/teddy-bear-heart.gif" alt="Neurocare logo"
+      /></a>
+      <div class="logo">Neuro Care</div>
+      <nav class="nav-links">
+        <a href="">Inicio</a>
+        <a href="#Servicios">Servicios</a>
+        <a href="#Nosotros">Nosotros</a>
+        <a href="#Contact">Contáctanos</a>
+      </nav>
+    </header>
+
+    <!--MAIN PAGE-->
+
+    <hr class="first-hr" />
+    <main>
+      <section id="Inicio">
+        <h1>Amor, cuidado y esperanza para cada niño</h1>
+        <p>
+          En Neuro Care ofrecemos cuidado de enfermería integral con un enfoque
+          centrado en el bienestar emocional y físico de tu pequeño. Nuestro
+          compromiso es estar a tu lado en cada etapa del tratamiento.
+        </p>
+      </section>
+      <hr class="second-hr" />
+
+      <!--SERVICES-->
+
+      <section id="Servicios">
+        <h1>Servicios</h1>
+
+        <h3>
+          Estamos contigo, en todo momento Cuidamos el cuerpo, aliviamos el
+          dolor y abrazamos las emociones.
+        </h3>
+
+        <div class="boxes">
+          <div class="first-box">
+            <h2>Orientación</h2>
+            <p class="box-paragraph">
+              Guía clara y amorosa para familias en cada etapa del tratamiento:
+              expectativas, cuidados en casa y a quién acudir.
+            </p>
+          </div>
+
+          <div class="second-box">
+            <h2>Manejo de dolor</h2>
+            <p class="box-paragraph">
+              Cuidado continuo y profesional para controlar el malestar,
+              garantizando el bienestar y descanso de tu hijo día y noche.
+            </p>
+          </div>
+
+          <div class="third-box">
+            <h2>Apoyo psicosocial</h2>
+            <p class="box-paragraph">
+              Acompañamiento emocional para el niño y su familia, porque sanar
+              también es sentirse escuchado y acompañado.
+            </p>
+          </div>
+        </div>
+        <a class="services-btn" href="servicios.html">Todos los servicios</a>
+      </section>
+      <hr class="third-hr" />
+
+      <!--ABOUT US-->
+
+      <section id="Nosotros">
+        <div class="us-description">
+          <h1>Nosotros</h1>
+          <p>
+            Personas reales, cuidado real. Somos un equipo de cinco
+            profesionales de enfermería dedicados a acompañar a tu familia con
+            calidez, respeto y experiencia, en cada etapa del tratamiento.
+          </p>
+          <a class="learn-btn" href="nosotros.html">Aprende más</a>
+        </div>
+
+        <div class="circle-image"></div>
+      </section>
+    </main>
+
+    <hr class="fourth-hr" />
+
+    <section id="Contact">
+      <h1 class="request-title">Solicita Información</h1>
+
+      <h3 class="form-instruction">
+        Completa este formulario para expresar tu interés en conocer más acerca
+        de nuestros servicios.
+      </h3>
+
+      <form action="https://formspree.io/f/xdegvlgy" method="POST">
+        <h4 class="form-title">Nombre</h4>
+        <input
+          type="text"
+          name="nombre"
+          class="form-input1"
+          placeholder="ex. John Doe"
+          required
+        />
+
+        <h4 class="form-title">Correo electrónico</h4>
+        <input
+          type="email"
+          name="email"
+          class="form-input1"
+          placeholder="ex. john.doe@example.com"
+          required
+        />
+
+        <h4 class="form-title">Información a solicitar</h4>
+        <input
+          type="text"
+          name="informacion"
+          class="form-input2"
+          placeholder="ex. Pérdida de memoria"
+        />
+
+        <div class="submit-btn">
+          <!-- Cambio: <button type="submit"> en vez de <a>, es lo que dispara el envío -->
+          <button type="submit">Someter</button>
+        </div>
+      </form>
+    </section>
+
+    <hr class="final-hr" />
+
+    <!--FOOTER-->
+
+    <footer>
+      <p>&copy;2026 Inter Bayamón • Proyecto educativo y empresarial</p>
+    </footer>
+  </body>
+</html>
