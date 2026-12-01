@@ -119,4 +119,4 @@ Hecho con mucho cariño por los estudiantes de enfermería:
 
 Nota: este es un proyecto estudiantil — Neuro Care todavía no es una agencia real, pero nos encantaría que algún día lo sea. 💜
 
-Programa de Enfermería · Universidad Interamericana de Puerto Rico, Recinto de Bayamón
+Programa de Enfermería · 2026 · Universidad Interamericana de Puerto Rico, Recinto de Bayamón.
