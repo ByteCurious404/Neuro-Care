@@ -5,9 +5,9 @@
     --rosa-fuerte:#ffafcc;
     --celeste:#bde0fe;
     --azul:#a2d2ff;
-    --texto:#5b4a6b;     /* morado oscuro para que el texto sea legible sobre los pasteles */
+    --texto:#5b4a6b;     /* morado oscuro para que el texto sea legible */
     --blanco:#ffffff;
-        --fondo:#fdf6fb;
+    --fondo:#fdf6fb;
 }
 
 body{
@@ -83,7 +83,7 @@ html{
     max-width:1000px;
 }
 #Inicio h1{
-    color:#9b7fc0;       /* lila de la paleta oscurecido para contraste */
+    color:#9b7fc0;       /* lila para contraste */
     font-size:44px;
     margin-bottom:24px;
 }
@@ -154,7 +154,7 @@ html{
 .first-box{border-top:6px solid var(--rosa-fuerte);}
 .second-box{border-top:6px solid var(--azul);}
 .third-box{border-top:6px solid var(--celeste);}
-/* Cambio: botón relleno azul cielo de la paleta, hover en rosa fuerte. */
+
 .services-btn{
     display:inline-block;
     margin:40px auto 0;
