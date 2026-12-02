@@ -1,4 +1,4 @@
-/* Misma paleta del coolors que styles.css */
+/* Misma paleta de colores que styles.css */
 :root{
     --lila:#cdb4db;
     --rosa:#ffc8dd;
@@ -7,7 +7,7 @@
     --azul:#a2d2ff;
     --texto:#5b4a6b;
     --blanco:#ffffff;
-        --fondo:#fdf6fb;
+    --fondo:#fdf6fb;
 }
 
 body{
