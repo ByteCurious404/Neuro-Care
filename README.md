@@ -96,8 +96,8 @@ Hecho con mucho cariño por los estudiantes de enfermería:
 - Eliel Ruiz
 - Sebastián Ramírez
 
-🎨 **Diseño y desarrollo del sitio web:** Daniel Velez - Estudiante de Informática
 
+🎨 Diseño y desarrollo del sitio web: Daniel Vélez, estudiante de informática, quien desarrolló el sitio web de manera independiente tras conocer — gracias al profesor Henry Bruckman — la necesidad del equipo de enfermería de un espacio digital para su proyecto. Durante el proceso, mantuvo comunicación constante con Coralis Rosario en representación del grupo de enfermería para asegurar que el sitio respondiera a las necesidades del equipo. 💻🤝
 
 ## 📚 Referencias
 
